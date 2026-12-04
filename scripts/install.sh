@@ -17,6 +17,9 @@ gnome-extensions pack "${ROOT_DIR}" \
     --schema="${ROOT_DIR}/schemas/org.gnome.shell.extensions.topbar-lyrics.gschema.xml"
 
 echo "Built bundle: ${BUNDLE_PATH}"
+if command -v sha256sum >/dev/null 2>&1; then
+    sha256sum "${BUNDLE_PATH}"
+fi
 
 if [[ "${1:-}" == "--pack-only" ]]; then
     exit 0

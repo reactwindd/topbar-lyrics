@@ -2,6 +2,7 @@
   "uuid": "topbar-lyrics@local",
   "name": "Topbar Lyrics",
   "description": "Display time-synced lyrics directly in the GNOME Shell top bar with an MPRIS media controls and full-lyrics popover.",
+  "url": "https://github.com/reactwindd/topbar-lyrics",
   "shell-version": [
     "49",
     "50",

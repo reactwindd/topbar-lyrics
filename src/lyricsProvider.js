@@ -322,7 +322,7 @@ export class LyricsProvider {
         this._cacheDir = GLib.build_filenamev([GLib.get_user_cache_dir(), 'topbar-lyrics']);
         this._session = new Soup.Session({
             timeout: 10,
-            user_agent: 'TopbarLyrics-GNOME/1.0 (https://github.com/local/topbar-lyrics)',
+            user_agent: 'TopbarLyrics-GNOME/1.0 (https://github.com/reactwindd/topbar-lyrics)',
         });
     }
 
