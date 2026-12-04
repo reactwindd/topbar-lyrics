@@ -1,0 +1,6 @@
+dist/
+*.shell-extension.zip
+schemas/gschemas.compiled
+.DS_Store
+*~
+*.swp

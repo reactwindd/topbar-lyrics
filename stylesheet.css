@@ -1,0 +1,149 @@
+/* Native GNOME top bar lyrics — no pill or dynamic-island chrome */
+.topbar-lyrics-container {
+    spacing: 4px;
+}
+
+.topbar-lyrics-box {
+    spacing: 6px;
+}
+
+.topbar-lyrics-icon {
+    icon-size: 14px;
+    opacity: 0.85;
+}
+
+.topbar-lyrics-label {
+    font-weight: 500;
+}
+
+.topbar-lyrics-inline-btn {
+    padding: 0 4px;
+    border-radius: 6px;
+    opacity: 0.75;
+}
+
+.topbar-lyrics-inline-btn:hover {
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Popover styling */
+.topbar-lyrics-menu {
+    min-width: 360px;
+    max-width: 440px;
+}
+
+.topbar-lyrics-header {
+    spacing: 10px;
+    padding: 4px 2px;
+}
+
+.topbar-lyrics-menu-title {
+    font-weight: 700;
+    font-size: 1.05em;
+}
+
+.topbar-lyrics-menu-subtitle {
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+.topbar-lyrics-menu-source {
+    font-size: 0.8em;
+    opacity: 0.6;
+    margin-top: 2px;
+}
+
+.topbar-lyrics-controls-row {
+    spacing: 8px;
+}
+
+.topbar-lyrics-transport-box,
+.topbar-lyrics-offset-box {
+    spacing: 4px;
+}
+
+.topbar-lyrics-icon-btn {
+    padding: 6px 8px;
+    border-radius: 6px;
+}
+
+.topbar-lyrics-offset-btn,
+.topbar-lyrics-offset-value {
+    padding: 4px 7px;
+    border-radius: 6px;
+    font-size: 0.85em;
+    font-variant-numeric: tabular-nums;
+}
+
+.topbar-lyrics-scroll {
+    max-height: 300px;
+}
+
+.topbar-lyrics-list {
+    spacing: 2px;
+    padding: 4px 2px;
+}
+
+.topbar-lyrics-row {
+    padding: 5px 8px;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.topbar-lyrics-row:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.topbar-lyrics-row-box {
+    spacing: 10px;
+}
+
+.topbar-lyrics-row-time {
+    font-size: 0.8em;
+    font-variant-numeric: tabular-nums;
+    opacity: 0.5;
+    min-width: 3.2em;
+    padding-top: 2px;
+}
+
+.topbar-lyrics-row-text {
+    opacity: 0.85;
+}
+
+.topbar-lyrics-row.past-lyric-line .topbar-lyrics-row-text {
+    opacity: 0.45;
+}
+
+.topbar-lyrics-row.active-lyric-line {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.topbar-lyrics-row.active-lyric-line .topbar-lyrics-row-text {
+    font-weight: 700;
+    opacity: 1;
+}
+
+.topbar-lyrics-row.active-lyric-line .topbar-lyrics-row-time {
+    opacity: 0.9;
+    font-weight: 700;
+}
+
+.topbar-lyrics-plain,
+.topbar-lyrics-empty {
+    padding: 12px 8px;
+    opacity: 0.8;
+}
+
+.topbar-lyrics-footer {
+    spacing: 8px;
+}
+
+.topbar-lyrics-footer-btn {
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.topbar-lyrics-btn-content {
+    spacing: 6px;
+}

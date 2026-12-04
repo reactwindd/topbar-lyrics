@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.topbar-lyrics" path="/org/gnome/shell/extensions/topbar-lyrics/">
+    <key name="panel-position" type="s">
+      <choices>
+        <choice value="left"/>
+        <choice value="center"/>
+        <choice value="right"/>
+      </choices>
+      <default>'left'</default>
+      <summary>Top bar position</summary>
+      <description>Which section of the GNOME top bar holds the lyrics indicator.</description>
+    </key>
+
+    <key name="panel-index" type="i">
+      <range min="0" max="20"/>
+      <default>1</default>
+      <summary>Top bar index</summary>
+      <description>Insert index within the selected top bar section.</description>
+    </key>
+
+    <key name="max-label-width" type="i">
+      <range min="120" max="900"/>
+      <default>360</default>
+      <summary>Maximum lyric width (px)</summary>
+      <description>Maximum horizontal width in pixels for the lyric text shown in the top bar.</description>
+    </key>
+
+    <key name="font-size-px" type="i">
+      <range min="10" max="26"/>
+      <default>14</default>
+      <summary>Top bar font size (px)</summary>
+      <description>Font size in pixels for the lyric text in the top bar.</description>
+    </key>
+
+    <key name="popover-font-size-px" type="i">
+      <range min="10" max="26"/>
+      <default>14</default>
+      <summary>Popover lyrics font size (px)</summary>
+      <description>Font size in pixels for the full lyrics list inside the popover menu.</description>
+    </key>
+
+    <key name="letter-spacing-px" type="i">
+      <range min="0" max="8"/>
+      <default>0</default>
+      <summary>Letter spacing (px)</summary>
+      <description>Extra horizontal spacing between characters (helpful for dense CJK characters).</description>
+    </key>
+
+    <key name="font-weight" type="i">
+      <range min="300" max="800"/>
+      <default>500</default>
+      <summary>Top bar font weight</summary>
+      <description>CSS font weight for top bar lyric text (400 is regular, 500 medium, 700 bold).</description>
+    </key>
+
+    <key name="font-family" type="s">
+      <default>''</default>
+      <summary>Custom font family</summary>
+      <description>Optional font family name for lyrics (leave empty to use the GNOME system font).</description>
+    </key>
+
+    <key name="show-inline-controls" type="b">
+      <default>false</default>
+      <summary>Show inline media buttons in top bar</summary>
+      <description>Display compact previous, play/pause, and next buttons beside the lyrics in the top bar.</description>
+    </key>
+
+    <key name="show-status-icon" type="b">
+      <default>true</default>
+      <summary>Show music status icon</summary>
+      <description>Show a small playback/music icon next to the active lyric in the top bar.</description>
+    </key>
+
+    <key name="show-track-when-no-lyrics" type="b">
+      <default>true</default>
+      <summary>Show track info when lyrics are unavailable</summary>
+      <description>Display Artist - Title in the top bar when no synced lyrics exist or during instrumental intros.</description>
+    </key>
+
+    <key name="show-instrumental" type="b">
+      <default>false</default>
+      <summary>Show instrumental breaks</summary>
+      <description>Switch the top bar to an instrumental marker on empty or instrumental LRC markers instead of keeping the previous lyric line visible.</description>
+    </key>
+
+    <key name="convert-to-simplified" type="b">
+      <default>true</default>
+      <summary>Convert lyrics to Simplified Chinese</summary>
+      <description>Automatically convert Traditional Chinese lyrics and track titles into Simplified Chinese for display.</description>
+    </key>
+
+    <key name="hide-when-stopped" type="b">
+      <default>true</default>
+      <summary>Hide when nothing is playing</summary>
+      <description>Hide the top bar lyrics indicator when no media player is active or playback is stopped.</description>
+    </key>
+
+    <key name="lyric-offset-ms" type="i">
+      <range min="-10000" max="10000"/>
+      <default>0</default>
+      <summary>Lyric sync offset (ms)</summary>
+      <description>Global time offset in milliseconds applied when matching synced lyrics (positive shows lyrics earlier).</description>
+    </key>
+
+    <key name="enable-online-lyrics" type="b">
+      <default>true</default>
+      <summary>Fetch synced lyrics online</summary>
+      <description>Query online lyric providers when local .lrc files are not found.</description>
+    </key>
+
+    <key name="lyrics-provider-mode" type="s">
+      <choices>
+        <choice value="auto"/>
+        <choice value="netease-first"/>
+        <choice value="lrclib-only"/>
+        <choice value="netease-only"/>
+      </choices>
+      <default>'auto'</default>
+      <summary>Online lyrics provider priority</summary>
+      <description>Provider order for online lyrics. Auto uses LRCLIB first and falls back to NetEase Cloud Music when CJK tracks return missing or English-only lyrics.</description>
+    </key>
+
+    <key name="local-lyrics-dir" type="s">
+      <default>''</default>
+      <summary>Local lyrics folder (.lrc / .yaml)</summary>
+      <description>Optional directory containing .lrc or lyclib .yaml files (~/.lrc is also checked automatically).</description>
+    </key>
+
+    <key name="preferred-player" type="s">
+      <default>''</default>
+      <summary>Preferred player filter</summary>
+      <description>Optional case-insensitive substring matching player name or MPRIS bus name (e.g. spotify, firefox, mpd).</description>
+    </key>
+
+    <key name="ignored-players" type="s">
+      <default>''</default>
+      <summary>Ignored players</summary>
+      <description>Comma-separated list of player substrings to ignore (e.g. kdeconnect, chromium).</description>
+    </key>
+  </schema>
+</schemalist>
